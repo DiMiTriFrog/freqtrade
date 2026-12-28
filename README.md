@@ -1,6 +1,10 @@
 # ![freqtrade](https://raw.githubusercontent.com/freqtrade/freqtrade/develop/docs/assets/freqtrade_poweredby.svg)
 
-If this fork helped you, support @DiMiTriFrog’s work here → **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/freqtrade/blob/develop/.github/DONATE.md#crypto)
+## ❤️ Did this make your day a little easier? :)
+
+If you enjoyed this fork, you can buy me (@DiMiTriFrog) dinner. It would mean a lot to me!
+
+**[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [💛 Donate with crypto](https://github.com/DiMiTriFrog/freqtrade/blob/develop/.github/DONATE.md#crypto)
 
 [![Freqtrade CI](https://github.com/freqtrade/freqtrade/workflows/Freqtrade%20CI/badge.svg)](https://github.com/freqtrade/freqtrade/actions/)
 [![DOI](https://joss.theoj.org/papers/10.21105/joss.04864/status.svg)](https://doi.org/10.21105/joss.04864)
